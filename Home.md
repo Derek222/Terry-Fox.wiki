@@ -1,7 +1,7 @@
-<!doctype html>
+
 <html>
 <head>
-<title>Terry Fox Blog</title>
+
 </head>
 <body>
   <link rel="stylesheet" href="main.css" />
