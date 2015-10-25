@@ -11,6 +11,7 @@ Terrance Stanley (Terry) Fox was born July 28, 1958. In 1980 he ran with one leg
 <img src="http://kickasstrips.com/wp-content/uploads/2013/02/Map-of-Terry-Fox-Run.jpg" width="300" length="300" align = "right">
 <img src="http://www.lauramurraypr.com/wp-content/uploads/2013/04/terryfox.jpg" align="left"
 height="400" width="300">
+ Copyright &copy; 2015 Derek Wu
 </body>
 
 
